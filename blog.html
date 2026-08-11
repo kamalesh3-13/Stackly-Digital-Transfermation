@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog — Digital Transformation</title>
+<link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16.png">
+<link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body>
+
+
+<div class="preloader" id="preloader">
+  <img src="assets/images/stackly-logo.png" alt="Stackly" class="preloader-logo">
+  <div class="preloader-bar"><div class="preloader-fill"></div></div>
+  <span class="preloader-tag">Loading transformation…</span>
+</div>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand"><img src="assets/images/stackly-logo.png" alt="Stackly" class="brand-logo"></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+      <div class="nav-links-cta">
+        <a href="login.html" class="btn btn-outline">Log in</a>
+        <a href="signup.html" class="btn btn-primary">Get started</a>
+      </div>
+    </nav>
+    <div class="nav-cta">
+      <a href="login.html" class="btn btn-outline">Log in</a>
+      <a href="signup.html" class="btn btn-primary">Get started</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- 1. PAGE HERO -->
+<section class="page-hero has-photo-bg">
+  <div class="photo-bg" style="background-image:url('assets/images/photos/blog-hero-disconnected.jpg');"></div>
+  <div class="container">
+    <div class="crumbs">Home / Blog</div>
+    <h1>Notes on migrations, automation, and the systems behind them.</h1>
+    <p class="lede">Written by the engineers and strategists running the engagements — not a marketing team.</p>
+  </div>
+</section>
+
+<!-- 2. FEATURED POST -->
+<section class="section tight">
+  <div class="container reveal">
+    <div class="eyebrow">Featured</div>
+    <a href="404.html" class="card" style="display:grid;grid-template-columns:1fr 1.1fr;gap:0;overflow:hidden;padding:0;">
+      <div style="aspect-ratio:auto;overflow:hidden;"><img src="assets/images/photos/blog-featured-neon.jpg" alt="A glowing red DIGITAL neon sign" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
+      <div style="padding:36px;display:flex;flex-direction:column;justify-content:center;">
+        <span class="tag">Strategy</span>
+        <h3 style="font-size:1.5rem;">The real cost of staying on legacy infrastructure</h3>
+        <p>It's rarely the software license that's expensive — it's the compounding hours lost to manual reconciliation, the deals stalled on slow reporting, and the staff who quietly build spreadsheet workarounds instead of asking for help.</p>
+        <p>We sat down with three clients six months post-migration to ask what actually changed. The answer wasn't faster servers — it was fewer 2am fire drills, a finance team that trusts its own numbers again, and an ops lead who finally deleted the spreadsheet she'd been secretly maintaining as a backup system for two years.</p>
+        <span class="date">May 9, 2026 · 7 min read</span>
+        <span style="margin-top:18px;font-weight:600;color:var(--cyan);font-size:.9rem;">Read the full post</span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- 3. CATEGORY FILTER -->
+<section class="tight" style="padding:20px 0;">
+  <div class="container">
+    <div class="tagcloud reveal">
+      <a href="#">All Posts</a>
+      <a href="#">Migration</a>
+      <a href="#">Automation</a>
+      <a href="#">Data</a>
+      <a href="#">Strategy</a>
+      <a href="#">Case Studies</a>
+    </div>
+  </div>
+</section>
+
+<!-- 4. POST GRID -->
+<section class="section tight">
+  <div class="container">
+    <div class="grid grid-3 reveal">
+      <a class="post-card" href="blog-post.html"><div class="thumb-photo"><img src="assets/images/photos/blog-grid-migration.jpg" alt="Camera rig digitizing archival film" loading="lazy"></div><span class="tag">Migration</span><h3>Why "lift and shift" fails without a data layer</h3><span class="date">June 2, 2026</span></a>
+      <a class="post-card" href="blog-post.html"><div class="thumb-photo"><img src="assets/images/photos/blog-grid-automation.jpg" alt="Circular step sequencer interface" loading="lazy"></div><span class="tag">Automation</span><h3>Mapping approval chains before you automate them</h3><span class="date">May 21, 2026</span></a>
+      <a class="post-card" href="blog-post.html"><div class="thumb-photo"><img src="assets/images/photos/blog-grid-data.jpg" alt="Layered system architecture diagram" loading="lazy"></div><span class="tag">Data</span><h3>What "single source of truth" actually requires</h3><span class="date">April 30, 2026</span></a>
+      <a class="post-card" href="blog-post.html"><div class="thumb-photo"><img src="assets/images/photos/blog-grid-casestudy.jpg" alt="An analyst reviewing data across two screens" loading="lazy"></div><span class="tag">Case Studies</span><h3>How Cascade Health cut claims time by 96%</h3><span class="date">April 14, 2026</span></a>
+      <a class="post-card" href="blog-post.html"><div class="thumb-photo"><img src="assets/images/photos/blog-grid-strategy.jpg" alt="Reviewing archival photo negatives on a light table" loading="lazy"></div><span class="tag">Strategy</span><h3>Reading a legacy system before you replace it</h3><span class="date">March 27, 2026</span></a>
+      <a class="post-card" href="blog-post.html"><div class="thumb-photo"><img src="assets/images/photos/blog-grid-parallel.jpg" alt="A USB drive next to a pile of printed photographs" loading="lazy"></div><span class="tag">Migration</span><h3>Running old and new systems in parallel, safely</h3><span class="date">March 11, 2026</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- 5. NEWSLETTER SIGNUP -->
+<section class="section on-dark tight">
+  <div class="container reveal" style="text-align:center;">
+    <div class="eyebrow" style="justify-content:center;">Newsletter</div>
+    <h2 style="max-width:32ch;margin-left:auto;margin-right:auto;">Get one transformation note a month. No noise.</h2>
+    <form class="newsletter-mini" style="max-width:420px;margin:20px auto 0;">
+      <input type="email" placeholder="you@company.com" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<!-- 6. POPULAR TAGS -->
+<section class="section tight">
+  <div class="container">
+    <div class="section-head reveal"><div><div class="eyebrow">Popular Topics</div><h2>Browse by what you're solving for.</h2></div></div>
+    <div class="tagcloud reveal">
+      <a href="#">Legacy Systems</a>
+      <a href="#">Zero-Downtime Cutover</a>
+      <a href="#">Workflow Automation</a>
+      <a href="#">Data Governance</a>
+      <a href="#">Cloud Cost</a>
+      <a href="#">Change Management</a>
+      <a href="#">Compliance</a>
+      <a href="#">ERP</a>
+    </div>
+  </div>
+</section>
+
+<!-- 7. FAQ -->
+<section class="section tight">
+  <div class="container">
+    <div class="section-head reveal"><div><div class="eyebrow">FAQ</div><h2>About the blog.</h2></div></div>
+    <div class="faq-list reveal">
+      <div class="faq-item">
+        <div class="faq-q"><span>How often do you publish new posts?</span><span class="plus"></span></div>
+        <div class="faq-a">Roughly twice a month — written by the engineers and strategists actually running the engagements, not a marketing team.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q"><span>Can I suggest a topic?</span><span class="plus"></span></div>
+        <div class="faq-a">Absolutely — send us a topic through the contact page and we'll consider it for an upcoming post.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q"><span>Is there a newsletter?</span><span class="plus"></span></div>
+        <div class="faq-a">Yes, one transformation note a month, no noise. Sign up below.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q"><span>Can I republish or reference your posts?</span><span class="plus"></span></div>
+        <div class="faq-a">Yes, with attribution and a link back to the original post. Reach out if you'd like to discuss syndication.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. CTA -->
+<section class="cta-band">
+  <div class="container reveal">
+    <div class="eyebrow" style="justify-content:center;">Have a Question?</div>
+    <h2>Want us to write about a specific problem you're facing?</h2>
+    <div class="hero-cta">
+      <a href="404.html" class="btn btn-primary">Send us a topic</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand"><img src="assets/images/stackly-logo.png" alt="Stackly" class="brand-logo"></div>
+        <p>We help enterprises retire legacy systems and rebuild on infrastructure that scales — without stopping operations to do it.</p>
+        <div class="social-icons"><a href="404.html" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V9H7v3h2v9h3v-9h2.3l.7-3H12V6.5a.5.5 0 0 1 .5-.5H15V3z"/></svg></a><a href="404.html" aria-label="X (Twitter)"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></a><a href="404.html" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6" fill="currentColor" stroke="none"/></svg></a><a href="404.html" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><line x1="8" y1="10" x2="8" y2="16"/><circle cx="8" cy="7" r=".6" fill="currentColor" stroke="none"/><path d="M12 16v-4a2 2 0 0 1 4 0v4"/><line x1="12" y1="10" x2="12" y2="16"/></svg></a><a href="404.html" aria-label="YouTube"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="4"/><path d="M10 9.5l6 2.5-6 2.5z" fill="currentColor" stroke="none"/></svg></a></div>
+      </div>
+      <div><h4>Quick Links</h4><ul>
+        <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul></div>
+      <div><h4>Account</h4><ul>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="signup.html">Get Started</a></li>
+      </ul></div>
+      <div>
+        <h4>Stay Informed</h4>
+        <p>Monthly notes on transformation strategy. No noise.</p>
+        <form class="newsletter-mini"><input type="email" placeholder="you@company.com" required><button type="submit">Join</button></form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Digital Transformation Co. All rights reserved.</span>
+      <span>Privacy Policy · Terms of Service</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="js/main.js?v=2"></script>
+</body>
+</html>

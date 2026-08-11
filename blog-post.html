@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Why "lift and shift" fails without a data layer — Digital Transformation</title>
+<link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16.png">
+<link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body>
+
+
+<div class="preloader" id="preloader">
+  <img src="assets/images/stackly-logo.png" alt="Stackly" class="preloader-logo">
+  <div class="preloader-bar"><div class="preloader-fill"></div></div>
+  <span class="preloader-tag">Loading transformation…</span>
+</div>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand"><img src="assets/images/stackly-logo.png" alt="Stackly" class="brand-logo"></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="blog.html" class="active">Blog</a>
+      <a href="contact.html">Contact</a>
+      <div class="nav-links-cta">
+        <a href="login.html" class="btn btn-outline">Log in</a>
+        <a href="signup.html" class="btn btn-primary">Get started</a>
+      </div>
+    </nav>
+    <div class="nav-cta">
+      <a href="login.html" class="btn btn-outline">Log in</a>
+      <a href="signup.html" class="btn btn-primary">Get started</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- 1. PAGE HERO -->
+<section class="page-hero">
+  <div class="container reveal">
+    <div class="crumbs">Home / Blog / Migration</div>
+    <span class="tag">Migration</span>
+    <h1 style="margin-top:14px;">Why "lift and shift" fails without a data layer</h1>
+    <p class="lede">It's rarely the software license that's expensive — it's the compounding hours lost to manual reconciliation, the deals stalled on slow reporting, and the staff who quietly build spreadsheet workarounds instead of asking for help.</p>
+  </div>
+</section>
+
+<!-- 2. ARTICLE -->
+<section class="section tight">
+  <div class="container reveal">
+    <div class="article-body">
+      <div class="article-cover">
+        <img src="assets/images/photos/blog-grid-migration.jpg" alt="Camera rig digitizing archival film" loading="lazy">
+      </div>
+      <div class="article-meta">
+        <img class="avatar" src="assets/images/photos/about-culture-ipad.jpg" alt="">
+        <div>
+          <div class="who">Marcus Webb, Solutions Architect</div>
+          <div class="when">June 2, 2026 · 7 min read</div>
+        </div>
+      </div>
+
+      <p>"Lift and shift" is the fastest way to say you've moved to the cloud. It's also the fastest way to end up paying cloud prices for on-prem problems. When a team re-hosts an application without touching the data underneath it, every broken integration, undocumented field mapping, and silent data-quality issue comes along for the ride — just running somewhere more expensive.</p>
+
+      <h2>The migration isn't the hard part</h2>
+      <p>Moving a virtual machine is a solved problem. What's rarely solved before a migration is the question of where the authoritative version of any given piece of data actually lives. Most legacy environments we open up have three or four systems that each believe they hold the "real" customer record, and nobody has fully reconciled them in years.</p>
+      <p>Skip that reconciliation and you don't remove the problem — you just move it into a shinier environment, where it's harder to see because everything looks modern on the surface.</p>
+
+      <blockquote>The system that goes live fastest isn't the win. The system that still makes sense to the team maintaining it eighteen months later is the win.</blockquote>
+
+      <h2>What a data layer actually buys you</h2>
+      <p>A proper data layer sits between your applications and your storage, and it does three things a straight lift-and-shift skips entirely:</p>
+      <ul>
+        <li><strong>Single source of truth.</strong> One system of record per entity, with everything else treated as a read replica or a sync target — not a second opinion.</li>
+        <li><strong>Auditable transformations.</strong> Every time data moves or changes shape, there's a record of what changed and why, so debugging a bad number doesn't mean guessing.</li>
+        <li><strong>Decoupling from any one application.</strong> When the front-end system eventually gets replaced again — and it will — the data underneath doesn't have to be re-migrated from scratch.</li>
+      </ul>
+
+      <h3>Where teams usually get stuck</h3>
+      <p>The most common failure point isn't technical, it's sequencing. Teams under deadline pressure migrate the application layer first because it's visible progress, and plan to "clean up the data later." Later rarely comes, because by then the old and new systems are both live, and untangling them without downtime is a much bigger job than doing it right the first time.</p>
+      <p>The engagements that go smoothly start with a two-to-three week data audit before a single server moves: mapping which systems are authoritative, what's duplicated, and what's genuinely safe to retire. It feels slow in week one. It's the reason week twelve doesn't involve a war room.</p>
+
+      <h2>A simpler way to think about it</h2>
+      <p>If you wouldn't trust a number pulled from your current systems to make a board-level decision, moving those same systems to the cloud won't change that. Fix the data layer, and the infrastructure migration gets dramatically easier — often simple enough that "lift and shift" stops being a compromise and starts being a perfectly reasonable step.</p>
+
+      <div class="article-share">
+        <span style="font-family:var(--mono);font-size:.78rem;color:var(--ink-soft);">Share this post</span>
+        <div class="social-icons">
+          <a href="404.html" aria-label="Share on X"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></a>
+          <a href="404.html" aria-label="Share on LinkedIn"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><line x1="8" y1="10" x2="8" y2="16"/><circle cx="8" cy="7" r=".6" fill="currentColor" stroke="none"/><path d="M12 16v-4a2 2 0 0 1 4 0v4"/><line x1="12" y1="10" x2="12" y2="16"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. MORE POSTS -->
+<section class="section on-paper2 tight">
+  <div class="container">
+    <div class="section-head reveal"><div><div class="eyebrow">Keep Reading</div><h2>More from the blog.</h2></div></div>
+    <div class="grid grid-3 reveal">
+      <a class="post-card" href="blog-post.html"><div class="thumb-photo"><img src="assets/images/photos/blog-grid-automation.jpg" alt="Circular step sequencer interface" loading="lazy"></div><span class="tag">Automation</span><h3>Mapping approval chains before you automate them</h3><span class="date">May 21, 2026</span></a>
+      <a class="post-card" href="blog-post.html"><div class="thumb-photo"><img src="assets/images/photos/blog-grid-data.jpg" alt="Layered system architecture diagram" loading="lazy"></div><span class="tag">Data</span><h3>What "single source of truth" actually requires</h3><span class="date">April 30, 2026</span></a>
+      <a class="post-card" href="blog-post.html"><div class="thumb-photo"><img src="assets/images/photos/blog-grid-casestudy.jpg" alt="An analyst reviewing data across two screens" loading="lazy"></div><span class="tag">Case Studies</span><h3>How Cascade Health cut claims time by 96%</h3><span class="date">April 14, 2026</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- 4. CTA -->
+<section class="cta-band">
+  <div class="container reveal">
+    <div class="eyebrow" style="justify-content:center;">Have a Question?</div>
+    <h2>Want us to write about a specific problem you're facing?</h2>
+    <div class="hero-cta">
+      <a href="contact.html" class="btn btn-primary">Send us a topic</a>
+      <a href="blog.html" class="btn btn-outline">Back to all posts</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand"><img src="assets/images/stackly-logo.png" alt="Stackly" class="brand-logo"></div>
+        <p>We help enterprises retire legacy systems and rebuild on infrastructure that scales — without stopping operations to do it.</p>
+        <div class="social-icons"><a href="404.html" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V9H7v3h2v9h3v-9h2.3l.7-3H12V6.5a.5.5 0 0 1 .5-.5H15V3z"/></svg></a><a href="404.html" aria-label="X (Twitter)"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></a><a href="404.html" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6" fill="currentColor" stroke="none"/></svg></a><a href="404.html" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><line x1="8" y1="10" x2="8" y2="16"/><circle cx="8" cy="7" r=".6" fill="currentColor" stroke="none"/><path d="M12 16v-4a2 2 0 0 1 4 0v4"/><line x1="12" y1="10" x2="12" y2="16"/></svg></a><a href="404.html" aria-label="YouTube"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="4"/><path d="M10 9.5l6 2.5-6 2.5z" fill="currentColor" stroke="none"/></svg></a></div>
+      </div>
+      <div><h4>Quick Links</h4><ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul></div>
+      <div><h4>Account</h4><ul>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="signup.html">Get Started</a></li>
+      </ul></div>
+      <div>
+        <h4>Stay Informed</h4>
+        <p>Monthly notes on transformation strategy. No noise.</p>
+        <form class="newsletter-mini"><input type="email" placeholder="you@company.com" required><button type="submit">Join</button></form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Digital Transformation Co. All rights reserved.</span>
+      <span>Privacy Policy · Terms of Service</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="js/main.js?v=2"></script>
+</body>
+</html>

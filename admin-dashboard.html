@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard — Digital Transformation</title>
+<link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16.png">
+<link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body>
+
+
+<div class="preloader" id="preloader">
+  <img src="assets/images/stackly-logo.png" alt="Stackly" class="preloader-logo">
+  <div class="preloader-bar"><div class="preloader-fill"></div></div>
+  <span class="preloader-tag">Loading transformation…</span>
+</div>
+
+<div class="dash">
+  <div class="dash-mobile-bar">
+    <a href="#" class="brand dash-logo" aria-label="Reload dashboard"><img src="assets/images/stackly-logo.png" alt="Stackly" class="brand-logo"></a>
+    <button class="dash-toggle" id="dashToggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+  <div class="dash-overlay" id="dashOverlay"></div>
+
+  <aside class="dash-side" id="dashSide">
+    <a href="#" class="brand dash-logo" aria-label="Reload dashboard"><img src="assets/images/stackly-logo.png" alt="Stackly" class="brand-logo"></a>
+    <nav class="dash-nav">
+      <a href="#overview" data-page="overview"><span class="dot"></span>Overview</a>
+      <a href="#projects" data-page="projects"><span class="dot"></span>Projects</a>
+      <a href="#team" data-page="team"><span class="dot"></span>Team</a>
+      <a href="#clients" data-page="clients"><span class="dot"></span>Clients</a>
+      <a href="#reports" data-page="reports"><span class="dot"></span>Reports</a>
+      <a href="#settings" data-page="settings"><span class="dot"></span>Settings</a>
+    </nav>
+    <div class="foot">
+      <div class="who" id="adminName">Admin</div>
+      <div class="role" id="adminEmail">Administrator</div>
+      <button class="logout-btn" data-logout>Log out</button>
+    </div>
+  </aside>
+
+  <main class="dash-main">
+
+    <!-- ============ OVERVIEW ============ -->
+    <div class="dash-page" data-page="overview">
+      <div class="dash-top">
+        <div>
+          <h1>Welcome back<span id="adminGreetName"></span></h1>
+          <div class="sub" id="adminGreetSub">Organization-wide overview · Updated live</div>
+        </div>
+        <a href="#" class="btn btn-primary">+ New project</a>
+      </div>
+
+      <div class="stat-grid">
+        <div class="stat-card"><div class="label">Active Engagements</div><div class="val">18</div><div class="delta up">+3 this month</div></div>
+        <div class="stat-card"><div class="label">Employees</div><div class="val">86</div><div class="delta up">+4 this quarter</div></div>
+        <div class="stat-card"><div class="label">Avg. Cycle Time</div><div class="val">14.2d</div><div class="delta up">-2.1d improved</div></div>
+        <div class="stat-card"><div class="label">Client Satisfaction</div><div class="val">4.8/5</div><div class="delta up">+0.2 vs last qtr</div></div>
+      </div>
+
+      <div class="dash-2col">
+        <div class="panel">
+          <div class="panel-head"><h3>Active projects</h3><a href="#projects" data-page="settings-link" class="btn btn-ghost dash-panel-link" data-goto="projects">View all</a></div>
+          <table>
+            <thead><tr><th>Client</th><th>Service</th><th>Stage</th><th>Progress</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>Northfield Bank</td><td>Systems Migration</td><td>Build</td><td style="width:140px;"><div class="track" style="height:6px;"><div class="fill" style="width:68%;"></div></div></td><td><span class="badge ok">On track</span></td></tr>
+              <tr><td>Orion Logistics</td><td>Process Automation</td><td>Design</td><td><div class="track" style="height:6px;"><div class="fill" style="width:32%;"></div></div></td><td><span class="badge ok">On track</span></td></tr>
+              <tr><td>Cascade Health</td><td>Data Modernization</td><td>Scale</td><td><div class="track" style="height:6px;"><div class="fill" style="width:94%;"></div></div></td><td><span class="badge ok">On track</span></td></tr>
+              <tr><td>Argus Manufacturing</td><td>Cloud Infrastructure</td><td>Assess</td><td><div class="track" style="height:6px;"><div class="fill" style="width:12%;"></div></div></td><td><span class="badge wait">At risk</span></td></tr>
+              <tr><td>Meridian Retail</td><td>Systems Migration</td><td>Build</td><td><div class="track" style="height:6px;"><div class="fill" style="width:55%;"></div></div></td><td><span class="badge ok">On track</span></td></tr>
+              <tr><td>Portland Utilities</td><td>Data Modernization</td><td>Design</td><td><div class="track" style="height:6px;"><div class="fill" style="width:20%;"></div></div></td><td><span class="badge bad">Delayed</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><h3>Recent activity</h3></div>
+          <div class="activity-item"><span class="dot"></span><div><div class="t">Cascade Health entered Stage 04 — Scale.</div><div class="meta">2 hours ago</div></div></div>
+          <div class="activity-item"><span class="dot"></span><div><div class="t">New employee onboarded to Automation team.</div><div class="meta">6 hours ago</div></div></div>
+          <div class="activity-item"><span class="dot"></span><div><div class="t">Portland Utilities flagged as delayed.</div><div class="meta">Yesterday</div></div></div>
+          <div class="activity-item"><span class="dot"></span><div><div class="t">Northfield Bank migration passed load testing.</div><div class="meta">2 days ago</div></div></div>
+          <div class="activity-item"><span class="dot"></span><div><div class="t">Q2 client satisfaction report published.</div><div class="meta">3 days ago</div></div></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Team workload</h3><a href="#team" class="btn btn-ghost dash-panel-link" data-goto="team">View all</a></div>
+        <table>
+          <thead><tr><th>Employee</th><th>Role</th><th>Assigned to</th><th>Open tasks</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>Jonah Reyes</td><td>Delivery Lead</td><td>Cascade Health</td><td>4</td><td><span class="badge ok">Available</span></td></tr>
+            <tr><td>Priya Nandakumar</td><td>Data Engineer</td><td>Portland Utilities</td><td>7</td><td><span class="badge wait">Near capacity</span></td></tr>
+            <tr><td>Marcus Webb</td><td>Solutions Architect</td><td>Northfield Bank</td><td>3</td><td><span class="badge ok">Available</span></td></tr>
+            <tr><td>Elena Petrova</td><td>Automation Engineer</td><td>Orion Logistics</td><td>5</td><td><span class="badge ok">Available</span></td></tr>
+            <tr><td>Sam Whitfield</td><td>QA Lead</td><td>Meridian Retail</td><td>9</td><td><span class="badge bad">At capacity</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- ============ PROJECTS ============ -->
+    <div class="dash-page" data-page="projects" hidden>
+      <div class="dash-top">
+        <div><h1>Projects</h1><div class="sub">Every active and recently closed engagement</div></div>
+        <a href="#" class="btn btn-primary">+ New project</a>
+      </div>
+      <div class="stat-grid">
+        <div class="stat-card"><div class="label">Active</div><div class="val">18</div><div class="delta up">+3 this month</div></div>
+        <div class="stat-card"><div class="label">On track</div><div class="val">14</div><div class="delta up">78%</div></div>
+        <div class="stat-card"><div class="label">At risk</div><div class="val">3</div><div class="delta down">Needs attention</div></div>
+        <div class="stat-card"><div class="label">Delayed</div><div class="val">1</div><div class="delta down">Portland Utilities</div></div>
+      </div>
+
+      <div class="viz-grid">
+        <div class="panel">
+          <div class="panel-head"><h3>Project health</h3></div>
+          <div class="donut-wrap">
+            <div class="donut" style="--donut-stops:var(--cyan) 0 77.8%, var(--amber) 77.8% 94.5%, #B3423D 94.5% 100%;">
+              <div class="donut-center"><span class="n">18</span><span class="lbl">Active</span></div>
+            </div>
+            <div class="donut-legend">
+              <div class="item"><span class="swatch" style="background:var(--cyan);"></span>On track — 14</div>
+              <div class="item"><span class="swatch" style="background:var(--amber);"></span>At risk — 3</div>
+              <div class="item"><span class="swatch" style="background:#B3423D;"></span>Delayed — 1</div>
+            </div>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="panel-head"><h3>Projects by service line</h3></div>
+          <div class="bar-chart">
+            <div class="bar-col"><span class="bar-val">5</span><div class="bar" style="height:83%;"></div><span class="bar-label">Migration</span></div>
+            <div class="bar-col"><span class="bar-val">4</span><div class="bar" style="height:67%;"></div><span class="bar-label">Automation</span></div>
+            <div class="bar-col"><span class="bar-val">5</span><div class="bar" style="height:83%;"></div><span class="bar-label">Data</span></div>
+            <div class="bar-col"><span class="bar-val">4</span><div class="bar" style="height:67%;"></div><span class="bar-label">Cloud</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>All projects</h3></div>
+        <table>
+          <thead><tr><th>Client</th><th>Service</th><th>Stage</th><th>Progress</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>Northfield Bank</td><td>Systems Migration</td><td>Build</td><td style="width:140px;"><div class="track" style="height:6px;"><div class="fill" style="width:68%;"></div></div></td><td><span class="badge ok">On track</span></td></tr>
+            <tr><td>Orion Logistics</td><td>Process Automation</td><td>Design</td><td><div class="track" style="height:6px;"><div class="fill" style="width:32%;"></div></div></td><td><span class="badge ok">On track</span></td></tr>
+            <tr><td>Cascade Health</td><td>Data Modernization</td><td>Scale</td><td><div class="track" style="height:6px;"><div class="fill" style="width:94%;"></div></div></td><td><span class="badge ok">On track</span></td></tr>
+            <tr><td>Argus Manufacturing</td><td>Cloud Infrastructure</td><td>Assess</td><td><div class="track" style="height:6px;"><div class="fill" style="width:12%;"></div></div></td><td><span class="badge wait">At risk</span></td></tr>
+            <tr><td>Meridian Retail</td><td>Systems Migration</td><td>Build</td><td><div class="track" style="height:6px;"><div class="fill" style="width:55%;"></div></div></td><td><span class="badge ok">On track</span></td></tr>
+            <tr><td>Portland Utilities</td><td>Data Modernization</td><td>Design</td><td><div class="track" style="height:6px;"><div class="fill" style="width:20%;"></div></div></td><td><span class="badge bad">Delayed</span></td></tr>
+            <tr><td>Vantage Insurance</td><td>Cloud Infrastructure</td><td>Build</td><td><div class="track" style="height:6px;"><div class="fill" style="width:47%;"></div></div></td><td><span class="badge ok">On track</span></td></tr>
+            <tr><td>Harbor Freight Co-op</td><td>Process Automation</td><td>Scale</td><td><div class="track" style="height:6px;"><div class="fill" style="width:88%;"></div></div></td><td><span class="badge ok">On track</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- ============ TEAM ============ -->
+    <div class="dash-page" data-page="team" hidden>
+      <div class="dash-top">
+        <div><h1>Team</h1><div class="sub">86 employees across 6 delivery pods</div></div>
+        <a href="#" class="btn btn-primary">+ Invite employee</a>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Utilization by employee</h3><span class="sub" style="font-family:var(--mono);font-size:.78rem;color:var(--ink-soft);">8 of 86 shown</span></div>
+        <div class="hbar-list">
+          <div class="hbar-row"><span class="hbar-who">Jonah Reyes</span><div class="hbar-track"><div class="hbar-fill" style="width:45%;"></div></div><span class="hbar-pct">45%</span></div>
+          <div class="hbar-row"><span class="hbar-who">Priya Nandakumar</span><div class="hbar-track"><div class="hbar-fill" style="width:78%;"></div></div><span class="hbar-pct">78%</span></div>
+          <div class="hbar-row"><span class="hbar-who">Marcus Webb</span><div class="hbar-track"><div class="hbar-fill" style="width:35%;"></div></div><span class="hbar-pct">35%</span></div>
+          <div class="hbar-row"><span class="hbar-who">Elena Petrova</span><div class="hbar-track"><div class="hbar-fill" style="width:56%;"></div></div><span class="hbar-pct">56%</span></div>
+          <div class="hbar-row"><span class="hbar-who">Sam Whitfield</span><div class="hbar-track"><div class="hbar-fill" style="width:95%;"></div></div><span class="hbar-pct">95%</span></div>
+          <div class="hbar-row"><span class="hbar-who">Dana Okafor</span><div class="hbar-track"><div class="hbar-fill" style="width:68%;"></div></div><span class="hbar-pct">68%</span></div>
+          <div class="hbar-row"><span class="hbar-who">Leo Fontaine</span><div class="hbar-track"><div class="hbar-fill" style="width:25%;"></div></div><span class="hbar-pct">25%</span></div>
+          <div class="hbar-row"><span class="hbar-who">Ruth Kim</span><div class="hbar-track"><div class="hbar-fill" style="width:56%;"></div></div><span class="hbar-pct">56%</span></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Team workload detail</h3></div>
+        <table>
+          <thead><tr><th>Employee</th><th>Role</th><th>Assigned to</th><th>Open tasks</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>Jonah Reyes</td><td>Delivery Lead</td><td>Cascade Health</td><td>4</td><td><span class="badge ok">Available</span></td></tr>
+            <tr><td>Priya Nandakumar</td><td>Data Engineer</td><td>Portland Utilities</td><td>7</td><td><span class="badge wait">Near capacity</span></td></tr>
+            <tr><td>Marcus Webb</td><td>Solutions Architect</td><td>Northfield Bank</td><td>3</td><td><span class="badge ok">Available</span></td></tr>
+            <tr><td>Elena Petrova</td><td>Automation Engineer</td><td>Orion Logistics</td><td>5</td><td><span class="badge ok">Available</span></td></tr>
+            <tr><td>Sam Whitfield</td><td>QA Lead</td><td>Meridian Retail</td><td>9</td><td><span class="badge bad">At capacity</span></td></tr>
+            <tr><td>Dana Okafor</td><td>Cloud Engineer</td><td>Vantage Insurance</td><td>6</td><td><span class="badge wait">Near capacity</span></td></tr>
+            <tr><td>Leo Fontaine</td><td>Business Analyst</td><td>Argus Manufacturing</td><td>2</td><td><span class="badge ok">Available</span></td></tr>
+            <tr><td>Ruth Kim</td><td>Automation Engineer</td><td>Harbor Freight Co-op</td><td>5</td><td><span class="badge ok">Available</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- ============ CLIENTS ============ -->
+    <div class="dash-page" data-page="clients" hidden>
+      <div class="dash-top">
+        <div><h1>Clients</h1><div class="sub">Accounts currently in an active engagement</div></div>
+        <a href="#" class="btn btn-primary">+ Add client</a>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Satisfaction distribution</h3></div>
+        <div class="donut-wrap">
+          <div class="donut" style="--donut-stops:var(--cyan) 0 66.7%, var(--amber) 66.7% 83.4%, #B3423D 83.4% 100%;">
+            <div class="donut-center"><span class="n">4.6</span><span class="lbl">Avg / 5</span></div>
+          </div>
+          <div class="donut-legend">
+            <div class="item"><span class="swatch" style="background:var(--cyan);"></span>4.5+ — 4 clients</div>
+            <div class="item"><span class="swatch" style="background:var(--amber);"></span>4.0–4.5 — 1 client</div>
+            <div class="item"><span class="swatch" style="background:#B3423D;"></span>Below 4.0 — 1 client</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Client accounts</h3></div>
+        <table>
+          <thead><tr><th>Client</th><th>Industry</th><th>Primary contact</th><th>Engagement</th><th>Satisfaction</th></tr></thead>
+          <tbody>
+            <tr><td>Northfield Bank</td><td>Financial Services</td><td>A. Marsh</td><td>Systems Migration</td><td><span class="badge ok">4.9/5</span></td></tr>
+            <tr><td>Orion Logistics</td><td>Logistics</td><td>T. Adeyemi</td><td>Process Automation</td><td><span class="badge ok">4.7/5</span></td></tr>
+            <tr><td>Cascade Health</td><td>Healthcare</td><td>R. Sloane</td><td>Data Modernization</td><td><span class="badge ok">4.8/5</span></td></tr>
+            <tr><td>Argus Manufacturing</td><td>Manufacturing</td><td>C. Duval</td><td>Cloud Infrastructure</td><td><span class="badge wait">4.1/5</span></td></tr>
+            <tr><td>Meridian Retail</td><td>Retail</td><td>P. Aguilar</td><td>Systems Migration</td><td><span class="badge ok">4.6/5</span></td></tr>
+            <tr><td>Portland Utilities</td><td>Utilities</td><td>J. Ostrander</td><td>Data Modernization</td><td><span class="badge bad">3.8/5</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- ============ REPORTS ============ -->
+    <div class="dash-page" data-page="reports" hidden>
+      <div class="dash-top">
+        <div><h1>Reports</h1><div class="sub">Delivery, financial, and satisfaction reporting</div></div>
+      </div>
+      <div class="stat-grid">
+        <div class="stat-card"><div class="label">On-time Delivery</div><div class="val">91%</div><div class="delta up">+4% vs last qtr</div></div>
+        <div class="stat-card"><div class="label">Utilization</div><div class="val">83%</div><div class="delta up">Healthy range</div></div>
+        <div class="stat-card"><div class="label">Revenue (Qtr)</div><div class="val">$4.2M</div><div class="delta up">+12% vs last qtr</div></div>
+        <div class="stat-card"><div class="label">Escalations</div><div class="val">2</div><div class="delta down">Down from 5</div></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Revenue by quarter</h3><span class="sub" style="font-family:var(--mono);font-size:.78rem;color:var(--ink-soft);">In $M</span></div>
+        <div class="bar-chart">
+          <div class="bar-col"><span class="bar-val">$3.1</span><div class="bar" style="height:57%;"></div><span class="bar-label">Q3 '25</span></div>
+          <div class="bar-col"><span class="bar-val">$3.6</span><div class="bar" style="height:67%;"></div><span class="bar-label">Q4 '25</span></div>
+          <div class="bar-col"><span class="bar-val">$3.9</span><div class="bar" style="height:76%;"></div><span class="bar-label">Q1 '26</span></div>
+          <div class="bar-col"><span class="bar-val">$4.2</span><div class="bar" style="height:100%;"></div><span class="bar-label">Q2 '26</span></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Available reports</h3></div>
+        <div class="activity-item"><span class="dot"></span><div><div class="t">Q2 Client Satisfaction Report</div><div class="meta">Published 3 days ago</div></div><a href="#" class="btn btn-ghost" style="margin-left:auto;">Download</a></div>
+        <div class="activity-item"><span class="dot"></span><div><div class="t">Q2 Delivery &amp; Cycle Time Report</div><div class="meta">Published 1 week ago</div></div><a href="#" class="btn btn-ghost" style="margin-left:auto;">Download</a></div>
+        <div class="activity-item"><span class="dot"></span><div><div class="t">Team Utilization Summary — June</div><div class="meta">Published 3 weeks ago</div></div><a href="#" class="btn btn-ghost" style="margin-left:auto;">Download</a></div>
+        <div class="activity-item"><span class="dot"></span><div><div class="t">Annual Financial Overview — FY25</div><div class="meta">Published 2 months ago</div></div><a href="#" class="btn btn-ghost" style="margin-left:auto;">Download</a></div>
+      </div>
+    </div>
+
+    <!-- ============ SETTINGS ============ -->
+    <div class="dash-page" data-page="settings" hidden>
+      <div class="dash-top">
+        <div><h1>Settings</h1><div class="sub">Your account preferences</div></div>
+      </div>
+      <div class="panel" style="max-width:520px;">
+        <div class="panel-head"><h3>Profile</h3></div>
+        <div class="field"><label for="setName">Full name</label><input id="setName" type="text"></div>
+        <div class="field" style="margin-top:14px;"><label for="setEmail">Email</label><input id="setEmail" type="email"></div>
+        <div class="field" style="margin-top:14px;"><label for="setRole">Role</label><input id="setRole" type="text" value="Administrator" disabled></div>
+        <div class="field" style="margin-top:18px;display:flex;align-items:center;gap:10px;">
+          <input id="setNotify" type="checkbox" checked style="width:18px;height:18px;accent-color:var(--cyan);">
+          <label for="setNotify" style="margin:0;">Email me weekly delivery summaries</label>
+        </div>
+        <button type="button" class="btn btn-primary" id="settingsSave" style="margin-top:20px;">Save changes</button>
+        <div class="form-note" id="settingsNote" style="margin-top:12px;"></div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="js/main.js?v=2"></script>
+<script src="js/auth.js?v=2"></script>
+<script>
+  const dtUser = dtRequireAuth('admin');
+  if (dtUser) {
+    document.getElementById('adminName').textContent = dtUser.name;
+    document.getElementById('adminEmail').textContent = dtUser.email;
+    document.getElementById('adminGreetName').textContent = ', ' + dtUser.name.split(' ')[0];
+    document.getElementById('adminGreetSub').textContent = 'Signed in as ' + dtUser.name + ' (' + dtUser.email + ') · Organization-wide overview';
+    const setName = document.getElementById('setName');
+    const setEmail = document.getElementById('setEmail');
+    if (setName) setName.value = dtUser.name;
+    if (setEmail) setEmail.value = dtUser.email;
+  }
+
+  // "View all" shortcuts on the Overview panels jump straight to that section
+  document.querySelectorAll('.dash-panel-link').forEach(a => {
+    a.addEventListener('click', (e) => {
+      e.preventDefault();
+      document.querySelector('.dash-nav a[data-page="' + a.dataset.goto + '"]')?.click();
+    });
+  });
+
+  // Settings save is a front-end demo (no backend) - just confirm inline
+  const settingsSave = document.getElementById('settingsSave');
+  if (settingsSave) {
+    settingsSave.addEventListener('click', () => {
+      const note = document.getElementById('settingsNote');
+      note.textContent = 'Saved ✓ (demo only — not connected to a backend yet)';
+      note.classList.add('ok', 'show');
+    });
+  }
+</script>
+</body>
+</html>

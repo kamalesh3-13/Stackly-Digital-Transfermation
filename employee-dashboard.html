@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Employee Dashboard — Digital Transformation</title>
+<link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16.png">
+<link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body>
+
+
+<div class="preloader" id="preloader">
+  <img src="assets/images/stackly-logo.png" alt="Stackly" class="preloader-logo">
+  <div class="preloader-bar"><div class="preloader-fill"></div></div>
+  <span class="preloader-tag">Loading transformation…</span>
+</div>
+
+<div class="dash">
+  <div class="dash-mobile-bar">
+    <a href="#" class="brand dash-logo" aria-label="Reload dashboard"><img src="assets/images/stackly-logo.png" alt="Stackly" class="brand-logo"></a>
+    <button class="dash-toggle" id="dashToggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+  <div class="dash-overlay" id="dashOverlay"></div>
+
+  <aside class="dash-side" id="dashSide">
+    <a href="#" class="brand dash-logo" aria-label="Reload dashboard"><img src="assets/images/stackly-logo.png" alt="Stackly" class="brand-logo"></a>
+    <nav class="dash-nav">
+      <a href="#overview" data-page="overview"><span class="dot"></span>My Dashboard</a>
+      <a href="#tasks" data-page="tasks"><span class="dot"></span>My Tasks</a>
+      <a href="#projects" data-page="projects"><span class="dot"></span>My Projects</a>
+      <a href="#timesheet" data-page="timesheet"><span class="dot"></span>Timesheet</a>
+      <a href="#profile" data-page="profile"><span class="dot"></span>Profile</a>
+    </nav>
+    <div class="foot">
+      <div class="who" id="empName">Employee</div>
+      <div class="role" id="empEmail">Employee</div>
+      <button class="logout-btn" data-logout>Log out</button>
+    </div>
+  </aside>
+
+  <main class="dash-main">
+
+    <!-- ============ OVERVIEW ============ -->
+    <div class="dash-page" data-page="overview">
+      <div class="dash-top">
+        <div>
+          <h1>Hey<span id="empGreetName"></span> 👋</h1>
+          <div class="sub" id="empGreetSub">Here's what's on your plate today</div>
+        </div>
+        <a href="#" class="btn btn-primary">+ Log task</a>
+      </div>
+
+      <div class="stat-grid">
+        <div class="stat-card"><div class="label">Open Tasks</div><div class="val">6</div><div class="delta down">2 due today</div></div>
+        <div class="stat-card"><div class="label">Active Project</div><div class="val">Cascade Health</div><div class="delta up">Stage 04 · Scale</div></div>
+        <div class="stat-card"><div class="label">Hours This Week</div><div class="val">31.5</div><div class="delta up">On pace</div></div>
+        <div class="stat-card"><div class="label">Tasks Completed</div><div class="val">142</div><div class="delta up">+12 this month</div></div>
+      </div>
+
+      <div class="dash-2col">
+        <div class="panel">
+          <div class="panel-head"><h3>My tasks</h3><a href="#tasks" class="btn btn-ghost dash-panel-link" data-goto="tasks">View all</a></div>
+          <div class="task-row"><input type="checkbox"><span class="txt">Validate claims routing logic — Cascade Health</span><span class="due">Due today</span></div>
+          <div class="task-row"><input type="checkbox"><span class="txt">Write handoff docs for automation module</span><span class="due">Due today</span></div>
+          <div class="task-row"><input type="checkbox"><span class="txt">Review data mapping for Portland Utilities</span><span class="due">Due tomorrow</span></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><h3>Current engagement</h3><a href="#projects" class="btn btn-ghost dash-panel-link" data-goto="projects">Details</a></div>
+          <h3 style="margin-bottom:6px;">Cascade Health</h3>
+          <p style="font-size:.9rem;">Data Modernization · Stage 04 of 4</p>
+          <div class="xshift" style="margin-top:14px;">
+            <div class="labels"><span>Assess · Design · Build</span><span>Scale</span></div>
+            <div class="track"><div class="fill" style="width:94%;"></div></div>
+            <div class="meta"><span>Started Jan 2026</span><span>Target: Aug 2026</span></div>
+          </div>
+          <div class="activity-item" style="margin-top:16px;"><span class="dot"></span><div><div class="t">Load testing passed on claims pipeline.</div><div class="meta">Yesterday</div></div></div>
+          <div class="activity-item"><span class="dot"></span><div><div class="t">Client walkthrough scheduled for Friday.</div><div class="meta">2 days ago</div></div></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>This week's timesheet</h3><a href="#timesheet" class="btn btn-ghost dash-panel-link" data-goto="timesheet">View all</a></div>
+        <table>
+          <thead><tr><th>Day</th><th>Project</th><th>Hours</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>Monday</td><td>Cascade Health</td><td>6.5</td><td><span class="badge ok">Logged</span></td></tr>
+            <tr><td>Tuesday</td><td>Cascade Health</td><td>7.0</td><td><span class="badge ok">Logged</span></td></tr>
+            <tr><td>Friday</td><td>Cascade Health</td><td>8.0</td><td><span class="badge wait">Pending</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Upcoming deadlines</h3></div>
+        <div class="activity-item"><span class="dot"></span><div><div class="t">Claims routing logic validation due — Cascade Health</div><div class="meta">Today, 5:00 PM</div></div></div>
+        <div class="activity-item"><span class="dot"></span><div><div class="t">Automation module handoff docs due</div><div class="meta">Today, 6:00 PM</div></div></div>
+        <div class="activity-item"><span class="dot"></span><div><div class="t">Client walkthrough — Cascade Health</div><div class="meta">Friday, 10:00 AM</div></div></div>
+        <div class="activity-item"><span class="dot"></span><div><div class="t">Weekly status report due</div><div class="meta">Monday, 9:00 AM</div></div></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Team announcements</h3></div>
+        <div class="activity-item"><span class="dot"></span><div><div class="t">New automation playbook published to the shared drive — worth a skim before your next sprint.</div><div class="meta">Posted 1 day ago · Ops team</div></div></div>
+        <div class="activity-item"><span class="dot"></span><div><div class="t">Company all-hands moved to Thursday 2:00 PM this week.</div><div class="meta">Posted 3 days ago · People team</div></div></div>
+        <div class="activity-item"><span class="dot"></span><div><div class="t">Q3 engagement kickoffs begin next Monday — check My Projects for assignments.</div><div class="meta">Posted 4 days ago · Delivery team</div></div></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>My goals this quarter</h3></div>
+        <div class="hbar-list">
+          <div class="hbar-row"><span class="hbar-who">Certifications</span><div class="hbar-track"><div class="hbar-fill" style="width:50%;"></div></div><span class="hbar-pct">1/2</span></div>
+          <div class="hbar-row"><span class="hbar-who">Client engagements</span><div class="hbar-track"><div class="hbar-fill" style="width:75%;"></div></div><span class="hbar-pct">3/4</span></div>
+          <div class="hbar-row"><span class="hbar-who">Internal mentoring hours</span><div class="hbar-track"><div class="hbar-fill" style="width:100%;"></div></div><span class="hbar-pct">6/6</span></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Quick links</h3></div>
+        <div class="mini-card-grid">
+          <a class="mini-card dash-panel-link" href="#" data-goto="tasks" style="text-decoration:none;"><h4>Submit a task</h4><div class="mini-meta">Log new work in seconds</div></a>
+          <a class="mini-card dash-panel-link" href="#" data-goto="timesheet" style="text-decoration:none;"><h4>Log hours</h4><div class="mini-meta">Update this week's timesheet</div></a>
+          <a class="mini-card dash-panel-link" href="#" data-goto="projects" style="text-decoration:none;"><h4>View documents</h4><div class="mini-meta">Project files & handoff decks</div></a>
+          <a class="mini-card dash-panel-link" href="#" data-goto="profile" style="text-decoration:none;"><h4>Update profile</h4><div class="mini-meta">Contact info & notifications</div></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ MY TASKS ============ -->
+    <div class="dash-page" data-page="tasks" hidden>
+      <div class="dash-top">
+        <div><h1>My Tasks</h1><div class="sub">6 tasks across your active engagement</div></div>
+        <a href="#" class="btn btn-primary">+ Log task</a>
+      </div>
+      <div class="kanban">
+        <div class="kanban-col">
+          <h4>To Do <span class="count">2</span></h4>
+          <div class="kanban-card"><div class="kanban-title">Review data mapping for Portland Utilities</div><div class="kanban-meta">Cascade Health · Due tomorrow</div></div>
+          <div class="kanban-card"><div class="kanban-title">Sync with QA on load test results</div><div class="kanban-meta">Cascade Health · Due Fri</div></div>
+        </div>
+        <div class="kanban-col">
+          <h4>In Progress <span class="count">2</span></h4>
+          <div class="kanban-card"><div class="kanban-title">Validate claims routing logic</div><div class="kanban-meta">Cascade Health · Due today</div></div>
+          <div class="kanban-card"><div class="kanban-title">Write handoff docs for automation module</div><div class="kanban-meta">Cascade Health · Due today</div></div>
+        </div>
+        <div class="kanban-col done">
+          <h4>Done <span class="count">2</span></h4>
+          <div class="kanban-card"><div class="kanban-title">Submit weekly status report</div><div class="kanban-meta">Completed Monday</div></div>
+          <div class="kanban-card"><div class="kanban-title">Onboard new automation engineer</div><div class="kanban-meta">Completed last week</div></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Priority tasks</h3></div>
+        <div class="task-row"><input type="checkbox"><span class="txt">Validate claims routing logic — Cascade Health</span><span class="due">High · Due today</span></div>
+        <div class="task-row"><input type="checkbox"><span class="txt">Write handoff docs for automation module</span><span class="due">High · Due today</span></div>
+        <div class="task-row"><input type="checkbox"><span class="txt">Sync with QA on load test results</span><span class="due">Medium · Due Fri</span></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Recently completed</h3></div>
+        <table>
+          <thead><tr><th>Task</th><th>Project</th><th>Completed</th></tr></thead>
+          <tbody>
+            <tr><td>Submit weekly status report</td><td>Cascade Health</td><td>Monday</td></tr>
+            <tr><td>Onboard new automation engineer</td><td>Internal</td><td>Last week</td></tr>
+            <tr><td>Finalize QA checklist</td><td>Cascade Health</td><td>2 weeks ago</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Overdue</h3></div>
+        <div class="task-row"><input type="checkbox"><span class="txt">Update onboarding checklist template</span><span class="due" style="color:var(--red,#c0392b);">2 days overdue</span></div>
+        <p style="font-size:.85rem;color:var(--ink-soft);margin-top:6px;">Nice work — that's the only item behind schedule.</p>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Tasks by project</h3></div>
+        <div class="mini-card-grid">
+          <div class="mini-card"><h4>Cascade Health</h4><div class="mini-meta">5 open tasks</div></div>
+          <div class="mini-card"><h4>Internal</h4><div class="mini-meta">1 open task</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ MY PROJECTS ============ -->
+    <div class="dash-page" data-page="projects" hidden>
+      <div class="dash-top">
+        <div><h1>My Projects</h1><div class="sub">Current and past engagements you've worked on</div></div>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h3>Cascade Health — active</h3></div>
+        <p style="font-size:.9rem;">Data Modernization · Stage 04 of 4</p>
+        <div class="xshift" style="margin-top:14px;">
+          <div class="labels"><span>Assess · Design · Build</span><span>Scale</span></div>
+          <div class="track"><div class="fill" style="width:94%;"></div></div>
+          <div class="meta"><span>Started Jan 2026</span><span>Target: Aug 2026</span></div>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h3>Past engagements</h3></div>
+        <div class="mini-card-grid">
+          <div class="mini-card">
+            <h4>Orion Logistics</h4>
+            <div class="mini-meta">Process Automation · Automation Engineer</div>
+            <span class="badge ok">Delivered</span>
+          </div>
+          <div class="mini-card">
+            <h4>Meridian Retail</h4>
+            <div class="mini-meta">Systems Migration · QA Support</div>
+            <span class="badge ok">Delivered</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Skills applied</h3></div>
+        <div class="mini-card-grid">
+          <div class="mini-card"><h4>Data Migration</h4><div class="mini-meta">Used on 3 engagements</div></div>
+          <div class="mini-card"><h4>Process Automation</h4><div class="mini-meta">Used on 2 engagements</div></div>
+          <div class="mini-card"><h4>QA & Testing</h4><div class="mini-meta">Used on 2 engagements</div></div>
+          <div class="mini-card"><h4>Client Workshops</h4><div class="mini-meta">Used on 1 engagement</div></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Project documents</h3></div>
+        <div class="activity-item"><span class="dot"></span><div><div class="t">Cascade Health — Stage 04 Scale Plan.pdf</div><div class="meta">Updated 2 days ago</div></div></div>
+        <div class="activity-item"><span class="dot"></span><div><div class="t">Cascade Health — Data Mapping Sheet.xlsx</div><div class="meta">Updated 5 days ago</div></div></div>
+        <div class="activity-item"><span class="dot"></span><div><div class="t">Orion Logistics — Final Handoff Deck.pptx</div><div class="meta">Delivered · Feb 2026</div></div></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Cascade Health — team</h3></div>
+        <div class="mini-card-grid">
+          <div class="mini-card"><h4>Priya Nair</h4><div class="mini-meta">Engagement Lead</div></div>
+          <div class="mini-card"><h4>Marcus Webb</h4><div class="mini-meta">Solutions Architect</div></div>
+          <div class="mini-card"><h4>You</h4><div class="mini-meta">Automation Engineer</div></div>
+          <div class="mini-card"><h4>Dana Ruiz</h4><div class="mini-meta">QA Lead</div></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Milestones — Cascade Health</h3></div>
+        <div class="activity-item"><span class="dot"></span><div><div class="t">Assess</div><div class="meta">Completed · Feb 2026</div></div></div>
+        <div class="activity-item"><span class="dot"></span><div><div class="t">Design</div><div class="meta">Completed · Apr 2026</div></div></div>
+        <div class="activity-item"><span class="dot"></span><div><div class="t">Build</div><div class="meta">Completed · Jun 2026</div></div></div>
+        <div class="activity-item"><span class="dot"></span><div><div class="t">Scale</div><div class="meta">In progress · Target Aug 2026</div></div></div>
+      </div>
+    </div>
+
+    <!-- ============ TIMESHEET ============ -->
+    <div class="dash-page" data-page="timesheet" hidden>
+      <div class="dash-top">
+        <div><h1>Timesheet</h1><div class="sub">This week · 31.5 hours logged</div></div>
+        <a href="#" class="btn btn-primary">+ Log hours</a>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h3>Hours by day</h3></div>
+        <div class="bar-chart">
+          <div class="bar-col"><span class="bar-val">6.5</span><div class="bar" style="height:81%;"></div><span class="bar-label">Mon</span></div>
+          <div class="bar-col"><span class="bar-val">7.0</span><div class="bar" style="height:88%;"></div><span class="bar-label">Tue</span></div>
+          <div class="bar-col"><span class="bar-val">6.0</span><div class="bar" style="height:75%;"></div><span class="bar-label">Wed</span></div>
+          <div class="bar-col"><span class="bar-val">4.0</span><div class="bar" style="height:50%;"></div><span class="bar-label">Thu</span></div>
+          <div class="bar-col"><span class="bar-val">8.0</span><div class="bar" style="height:100%;"></div><span class="bar-label">Fri</span></div>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h3>This week — detail</h3></div>
+        <table>
+          <thead><tr><th>Day</th><th>Project</th><th>Hours</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>Monday</td><td>Cascade Health</td><td>6.5</td><td><span class="badge ok">Logged</span></td></tr>
+            <tr><td>Tuesday</td><td>Cascade Health</td><td>7.0</td><td><span class="badge ok">Logged</span></td></tr>
+            <tr><td>Wednesday</td><td>Cascade Health</td><td>6.0</td><td><span class="badge ok">Logged</span></td></tr>
+            <tr><td>Thursday</td><td>Internal training</td><td>4.0</td><td><span class="badge ok">Logged</span></td></tr>
+            <tr><td>Friday</td><td>Cascade Health</td><td>8.0</td><td><span class="badge wait">Pending</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Monthly summary</h3></div>
+        <div class="stat-grid" style="margin-bottom:0;">
+          <div class="stat-card"><div class="label">Hours Logged</div><div class="val">126.5</div><div class="delta up">On pace</div></div>
+          <div class="stat-card"><div class="label">Billable</div><div class="val">118.0</div><div class="delta up">93%</div></div>
+          <div class="stat-card"><div class="label">Internal</div><div class="val">8.5</div><div class="delta down">7%</div></div>
+          <div class="stat-card"><div class="label">Overtime</div><div class="val">2.0</div><div class="delta down">Approved</div></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Time-off balance</h3></div>
+        <div class="hbar-list">
+          <div class="hbar-row"><span class="hbar-who">PTO days</span><div class="hbar-track"><div class="hbar-fill" style="width:68%;"></div></div><span class="hbar-pct">12/18</span></div>
+          <div class="hbar-row"><span class="hbar-who">Sick days</span><div class="hbar-track"><div class="hbar-fill" style="width:40%;"></div></div><span class="hbar-pct">2/5</span></div>
+          <div class="hbar-row"><span class="hbar-who">Volunteer days</span><div class="hbar-track"><div class="hbar-fill" style="width:100%;"></div></div><span class="hbar-pct">2/2</span></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Upcoming time off</h3></div>
+        <table>
+          <thead><tr><th>Dates</th><th>Type</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>Aug 24 – Aug 26</td><td>PTO</td><td><span class="badge ok">Approved</span></td></tr>
+            <tr><td>Sep 15</td><td>Volunteer day</td><td><span class="badge wait">Pending</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Overtime & approvals</h3></div>
+        <div class="activity-item"><span class="dot"></span><div><div class="t">2.0 hrs overtime approved — Cascade Health, Friday cutover support</div><div class="meta">Approved by Priya Nair · 2 days ago</div></div></div>
+        <div class="activity-item"><span class="dot"></span><div><div class="t">Timesheet for week of Jun 30 submitted for approval</div><div class="meta">Awaiting manager sign-off</div></div></div>
+      </div>
+    </div>
+
+    <!-- ============ PROFILE ============ -->
+    <div class="dash-page" data-page="profile" hidden>
+      <div class="dash-top">
+        <div><h1>Profile</h1><div class="sub">Your account details</div></div>
+      </div>
+      <div class="panel" style="max-width:520px;">
+        <div class="panel-head"><h3>Details</h3></div>
+        <div class="field"><label for="empSetName">Full name</label><input id="empSetName" type="text"></div>
+        <div class="field" style="margin-top:14px;"><label for="empSetEmail">Email</label><input id="empSetEmail" type="email"></div>
+        <div class="field" style="margin-top:14px;"><label for="empSetRole">Role</label><input id="empSetRole" type="text" value="Employee" disabled></div>
+        <div class="field" style="margin-top:18px;display:flex;align-items:center;gap:10px;">
+          <input id="empSetNotify" type="checkbox" checked style="width:18px;height:18px;accent-color:var(--cyan);">
+          <label for="empSetNotify" style="margin:0;">Email me daily task reminders</label>
+        </div>
+        <button type="button" class="btn btn-primary" id="profileSave" style="margin-top:20px;">Save changes</button>
+        <div class="form-note" id="profileNote" style="margin-top:12px;"></div>
+      </div>
+
+      <div class="panel" style="max-width:520px;">
+        <div class="panel-head"><h3>Security</h3></div>
+        <p style="font-size:.9rem;color:var(--ink-soft);margin-bottom:16px;">Manage your password and account access.</p>
+        <a href="forgot-password.html" class="btn btn-outline">Change password</a>
+      </div>
+
+      <div class="panel" style="max-width:520px;">
+        <div class="panel-head"><h3>Notification preferences</h3></div>
+        <div class="field" style="display:flex;align-items:center;gap:10px;">
+          <input id="empNotifyTasks" type="checkbox" checked style="width:18px;height:18px;accent-color:var(--cyan);">
+          <label for="empNotifyTasks" style="margin:0;">Daily task reminders</label>
+        </div>
+        <div class="field" style="margin-top:14px;display:flex;align-items:center;gap:10px;">
+          <input id="empNotifyProject" type="checkbox" checked style="width:18px;height:18px;accent-color:var(--cyan);">
+          <label for="empNotifyProject" style="margin:0;">Project status updates</label>
+        </div>
+        <div class="field" style="margin-top:14px;display:flex;align-items:center;gap:10px;">
+          <input id="empNotifyTeam" type="checkbox" style="width:18px;height:18px;accent-color:var(--cyan);">
+          <label for="empNotifyTeam" style="margin:0;">Team announcements</label>
+        </div>
+      </div>
+
+      <div class="panel" style="max-width:520px;">
+        <div class="panel-head"><h3>Active sessions</h3></div>
+        <div class="activity-item"><span class="dot"></span><div><div class="t">Chrome on Windows — this device</div><div class="meta">Active now</div></div></div>
+        <div class="activity-item"><span class="dot"></span><div><div class="t">Safari on iPhone</div><div class="meta">Last active 2 days ago</div></div></div>
+        <button type="button" class="btn btn-outline" style="margin-top:10px;">Sign out other sessions</button>
+      </div>
+
+      <div class="panel" style="max-width:520px;">
+        <div class="panel-head"><h3>Emergency contact</h3></div>
+        <div class="field"><label for="empEmContactName">Contact name</label><input id="empEmContactName" type="text" placeholder="Full name"></div>
+        <div class="field" style="margin-top:14px;"><label for="empEmContactPhone">Phone number</label><input id="empEmContactPhone" type="tel" placeholder="(555) 555-5555"></div>
+        <button type="button" class="btn btn-primary" style="margin-top:18px;">Save contact</button>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="js/main.js?v=2"></script>
+<script src="js/auth.js?v=2"></script>
+<script>
+  const dtUser = dtRequireAuth('employee');
+  if (dtUser) {
+    document.getElementById('empName').textContent = dtUser.name;
+    document.getElementById('empEmail').textContent = dtUser.email;
+    document.getElementById('empGreetName').textContent = ', ' + dtUser.name.split(' ')[0];
+    document.getElementById('empGreetSub').textContent = 'Signed in as ' + dtUser.name + ' (' + dtUser.email + ') · Here\'s what\'s on your plate today';
+    const setName = document.getElementById('empSetName');
+    const setEmail = document.getElementById('empSetEmail');
+    if (setName) setName.value = dtUser.name;
+    if (setEmail) setEmail.value = dtUser.email;
+  }
+
+  document.querySelectorAll('.task-row input[type="checkbox"]').forEach(cb => {
+    cb.addEventListener('change', () => cb.closest('.task-row').classList.toggle('done', cb.checked));
+  });
+
+  document.querySelectorAll('.dash-panel-link').forEach(a => {
+    a.addEventListener('click', (e) => {
+      e.preventDefault();
+      document.querySelector('.dash-nav a[data-page="' + a.dataset.goto + '"]')?.click();
+    });
+  });
+
+  const profileSave = document.getElementById('profileSave');
+  if (profileSave) {
+    profileSave.addEventListener('click', () => {
+      const note = document.getElementById('profileNote');
+      note.textContent = 'Saved ✓ (demo only — not connected to a backend yet)';
+      note.classList.add('ok', 'show');
+    });
+  }
+</script>
+</body>
+</html>

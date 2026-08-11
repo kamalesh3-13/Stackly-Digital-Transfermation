@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign Up — Digital Transformation</title>
+<link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16.png">
+<link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body>
+
+
+<div class="preloader" id="preloader">
+  <img src="assets/images/stackly-logo.png" alt="Stackly" class="preloader-logo">
+  <div class="preloader-bar"><div class="preloader-fill"></div></div>
+  <span class="preloader-tag">Loading transformation…</span>
+</div>
+
+<div class="auth-shell">
+  <div class="auth-visual has-photo-bg">
+    <div class="photo-bg" style="background-image:url('assets/images/photos/signup-bg-matrix.jpg');"></div>
+    <a href="index.html" class="brand"><img src="assets/images/stackly-logo.png" alt="Stackly" class="brand-logo"></a>
+    <div>
+      <div class="eyebrow">Get Started</div>
+      <h1 style="font-size:2.1rem;">Create your account.</h1>
+      <p style="color:#B7BFD1;max-width:36ch;">Set up access for yourself or your team to track engagements from day one.</p>
+      <div class="morph-panel" style="margin-top:30px;max-width:360px;">
+        <div class="morph-card legacy"><span class="k">Before</span>Scattered updates over email</div>
+        <div class="morph-card digital"><span class="k">After</span>One live dashboard</div>
+      </div>
+    </div>
+    <p style="font-size:.8rem;color:#6B7286;">© 2026 Digital Transformation Co.</p>
+  </div>
+
+  <div class="auth-form-side">
+    <div class="auth-box">
+      <h1>Create an account</h1>
+      <p>Takes less than a minute.</p>
+      <div class="form-note" id="signupNote"></div>
+      <form id="signupForm" novalidate>
+        <div class="field">
+          <label for="suName">Full name</label>
+          <input id="suName" type="text" data-name-field required>
+          <span class="error-msg"></span>
+        </div>
+        <div class="field">
+          <label for="suEmail">Email</label>
+          <input id="suEmail" type="email" required>
+          <span class="error-msg"></span>
+        </div>
+        <div class="field">
+          <label for="suPassword">Password</label>
+          <input id="suPassword" type="password" required>
+          <span class="error-msg"></span>
+        </div>
+        <div class="field">
+          <label for="suRole">Account type</label>
+          <select id="suRole">
+            <option value="employee">Employee</option>
+            <option value="admin">Admin</option>
+          </select>
+          <span class="hint">Demo only — normally an admin would assign this.</span>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Create account</button>
+      </form>
+      <p class="hint">Already have an account? <a href="login.html" style="color:var(--cyan);font-weight:600;">Log in</a></p>
+      <p class="hint"><a href="index.html" style="color:var(--ink-soft);">Back to home</a></p>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="js/main.js?v=2"></script>
+<script src="js/auth.js?v=2"></script>
+</body>
+</html>
